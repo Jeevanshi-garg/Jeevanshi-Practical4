@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Flower Blog</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: darkred;
+        }
+
+        h2 {
+            color: purple;
+        }
+
+        .special {
+            background-color: lightpink;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        #important {
+            color: darkgreen;
+            font-weight: bold;
+        }
+
+        .demo {
+            color: blue;
+        }
+
+        #demo-text {
+            color: green;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Flower Blog</h1>
+        <p>Exploring the Beautiful World of Flowers</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#types">Types</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#css">CSS Demo</a>
+    </nav>
+
+    <main>
+
+        <!-- Introduction -->
+
+        <section id="home">
+
+            <h2>Introduction to Flowers</h2>
+
+            <p>
+                Flowers are one of the most beautiful
+                creations of nature. They come in
+                different colours, shapes and sizes.
+            </p>
+
+            <p class="special">
+                Flowers are used for decoration,
+                celebrations, medicines and perfumes.
+                They also attract bees and butterflies.
+            </p>
+
+        </section>
+
+        <!-- Types of Flowers -->
+
+        <section id="types">
+
+            <h2>Popular Types of Flowers</h2>
+
+            <p>
+                Some popular flowers are:
+            </p>
+
+            <ul>
+                <li>Rose</li>
+                <li>Sunflower</li>
+                <li>Lotus</li>
+                <li>Jasmine</li>
+                <li>Marigold</li>
+            </ul>
+
+            <p id="important">
+                Roses are commonly known as
+                symbols of love and beauty.
+            </p>
+
+        </section>
+
+        <!-- Benefits -->
+
+        <section id="benefits">
+
+            <h2>Benefits of Flowers</h2>
+
+            <ol>
+                <li>Flowers make our surroundings beautiful.</li>
+                <li>They attract pollinators.</li>
+                <li>Some flowers are used in medicines.</li>
+                <li>They are used in perfumes.</li>
+                <li>They help plants reproduce.</li>
+            </ol>
+
+        </section>
+
+        <!-- CSS Demonstration -->
+
+        <section id="css">
+
+            <h2>CSS Styling Demonstration</h2>
+
+            <h3>1. Element Selector</h3>
+
+            <p>
+                This paragraph is styled using
+                the p element selector in external CSS.
+            </p>
+
+            <h3>2. Class Selector</h3>
+
+            <p class="special">
+                This paragraph uses the .special
+                class selector.
+            </p>
+
+            <h3>3. ID Selector</h3>
+
+            <p id="important-demo">
+                This paragraph uses an ID selector.
+            </p>
+
+            <h3>4. Inline CSS</h3>
+
+            <p style="color: red; font-size: 20px;">
+                This paragraph uses inline CSS.
+                Its text colour is red.
+            </p>
+
+            <h3>5. CSS Specificity</h3>
+
+            <p class="demo" id="demo-text">
+                This text appears green because
+                the ID selector has higher specificity
+                than the class selector.
+            </p>
+
+            <h3>6. CSS Precedence</h3>
+
+            <p class="demo"
+               id="demo-text2"
+               style="color: orange;">
+                This text appears orange because
+                inline CSS overrides the normal
+                class and ID colour rules.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Flower Blog | Created Using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
